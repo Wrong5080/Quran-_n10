@@ -428,7 +428,7 @@
                     <span id="readerSurahVersesCount">٧ آيات</span>
                 </div>
                 <h2 id="readerSurahName" class="quran-text text-3xl sm:text-5xl font-bold text-[#111111] dark:text-nescafe-300 leading-normal">سورة الفاتحة</h2>
-                <p id="readerSurahEnglish" class="text-xs sm:text-sm text-[#111111]/65 dark:text-nescafe-400/70 font-semibold">Al-Faatiha • The Opening</p>
+                <p id="readerSurahEnglish" class="hidden"></p>
 
                 <!-- Basmala -->
                 <div id="basmalaContainer" class="pt-3 border-t border-nescafe-200/70 dark:border-darkborder">
@@ -1195,7 +1195,7 @@
                 const surahMeta = state.surahs.find((s) => s.number === surahNumber);
                 if (surahMeta) {
                     el.readerSurahName.textContent = surahMeta.name;
-                    el.readerSurahEnglish.textContent = `${surahMeta.englishName} • ${surahMeta.englishNameTranslation}`;
+                    el.readerSurahEnglish.textContent = '';
                     el.readerSurahRevelation.textContent = surahMeta.revelationType === 'Meccan' ? 'سورة مكية' : 'سورة مدنية';
                     el.readerSurahVersesCount.textContent = `${toArabicDigits(surahMeta.numberOfAyahs)} آية`;
                     el.basmalaContainer.classList.toggle('hidden', surahNumber === 1 || surahNumber === 9);
@@ -1403,26 +1403,21 @@
 
         function openBookmarksModal() {
             if (state.bookmarks.length === 0) {
-                el.bookmarksListContainer.innerHTML = `
-                    <div class="py-10 text-center space-y-2">
-                        <p class="text-3xl">🔖</p>
-                        <p class="text-sm font-bold text-[#111111]/70 dark:text-nescafe-400">لا توجد آيات محفوظة بعد.</p>
-                    </div>`;
+                el.bookmarksListContainer.innerHTML = `<p class="text-xs text-center py-8 text-[#111111]/65 dark:text-nescafe-400/70">لا توجد آيات محفوظة بعد.</p>`;
             } else {
                 el.bookmarksListContainer.innerHTML = state.bookmarks
                     .map(
-                        (b, i) => `
-                        <div class="p-3.5 rounded-2xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder space-y-2">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-extrabold text-royal-700 dark:text-crimson-400">${b.surahName} — آية (${toArabicDigits(b.ayahNumber)})</span>
-                                <div class="flex items-center gap-2">
-                                    <button type="button" onclick="openSurah(${b.surahNumber}, ${b.ayahNumber}); closeBookmarksModal();" class="text-xs font-bold text-royal-600 dark:text-crimson-400 hover:underline">الذهاب للآية</button>
-                                    <button type="button" onclick="removeBookmarkByIndex(${i})" class="text-xs text-crimson-600 dark:text-crimson-400 hover:opacity-80" title="حذف">
-                                        🗑️
-                                    </button>
-                                </div>
+                        (b, idx) => `
+                        <div class="p-4 rounded-2xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder space-y-2.5">
+                            <div class="flex items-center justify-between gap-2">
+                                <button type="button" onclick="openSurah(${b.surahNumber}, ${b.ayahNumber}); closeBookmarksModal();" class="text-xs font-extrabold text-royal-700 dark:text-crimson-400 hover:underline">
+                                    ${b.surahName} — آية (${toArabicDigits(b.ayahNumber)})
+                                </button>
+                                <button type="button" onclick="removeBookmarkByIndex(${idx})" class="text-xs font-bold text-crimson-600 dark:text-crimson-400 hover:underline">
+                                    حذف
+                                </button>
                             </div>
-                            <p class="quran-text text-lg text-[#111111] dark:text-nescafe-300">${b.ayahText}</p>
+                            <p class="quran-text text-xl text-[#111111] dark:text-nescafe-300 leading-relaxed">${b.ayahText}</p>
                         </div>`
                     )
                     .join('');
