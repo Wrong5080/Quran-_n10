@@ -196,7 +196,7 @@
         <div class="max-w-7xl mx-auto px-2.5 sm:px-6 min-h-16 py-2 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2">
             <!-- Brand & Geometric Islamic SVG Emblem -->
             <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-                <button id="toggleSidebarBtn" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition" title="فهرس السور">
+                <button id="toggleSidebarBtn" type="button" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition" title="فهرس السور">
                     <span class="text-base sm:text-lg font-extrabold leading-none">☰</span>
                 </button>
                 <div id="homeLogoBtn" class="flex items-center gap-2 sm:gap-2.5 cursor-pointer group">
@@ -217,11 +217,11 @@
 
             <!-- Main Section Switcher Tabs (Quran vs Hadith) -->
             <nav class="order-3 sm:order-2 w-full sm:w-auto flex items-center justify-center bg-nescafe-100 dark:bg-darkelevated p-1 rounded-2xl border border-nescafe-200 dark:border-darkborder">
-                <button id="tabQuranBtn" class="flex-1 sm:flex-initial justify-center px-3 sm:px-5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 bg-royal-600 dark:bg-crimson-600 text-white shadow-xs flex items-center gap-1.5">
+                <button id="tabQuranBtn" type="button" class="flex-1 sm:flex-initial justify-center px-3 sm:px-5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 bg-royal-600 dark:bg-crimson-600 text-white shadow-xs flex items-center gap-1.5">
                     <span>📖</span>
                     <span>القرآن الكريم</span>
                 </button>
-                <button id="tabHadithBtn" class="flex-1 sm:flex-initial justify-center px-3 sm:px-5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 flex items-center gap-1.5">
+                <button id="tabHadithBtn" type="button" class="flex-1 sm:flex-initial justify-center px-3 sm:px-5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 flex items-center gap-1.5">
                     <span>📜</span>
                     <span>الأحاديث النبوية</span>
                 </button>
@@ -229,25 +229,25 @@
 
             <!-- Action Controls -->
             <div class="order-2 sm:order-3 flex items-center gap-1 sm:gap-2 shrink-0">
-                <button id="headerResumeBtn" class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/35 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white border border-royal-200 dark:border-crimson-700/50 text-xs font-bold transition-all duration-200" title="متابعة آخر آية قرأتها">
+                <button id="headerResumeBtn" type="button" class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/35 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white border border-royal-200 dark:border-crimson-700/50 text-xs font-bold transition-all duration-200" title="متابعة آخر آية قرأتها">
                     <span class="w-2 h-2 rounded-full bg-royal-600 dark:bg-crimson-500 animate-ping"></span>
                     <span>إكمال القراءة</span>
                 </button>
 
-                <button id="openSearchModalBtn" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="البحث في آيات القرآن">
+                <button id="openSearchModalBtn" type="button" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="البحث في آيات القرآن">
                     🔍
                 </button>
 
-                <button id="openBookmarksBtn" class="relative p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="الآيات المحفوظة">
+                <button id="openBookmarksBtn" type="button" class="relative p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="الآيات المحفوظة">
                     🔖
                     <span id="bookmarkBadge" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-royal-600 dark:bg-crimson-500 animate-pulse"></span>
                 </button>
 
-                <button id="toggleSettingsBtn" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="إعدادات القراءة والخط">
+                <button id="toggleSettingsBtn" type="button" class="p-2 sm:p-2.5 rounded-xl hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-400 hover:text-royal-700 dark:hover:text-crimson-400 transition text-sm" title="إعدادات القراءة والخط">
                     ⚙️
                 </button>
 
-                <button id="themeToggleBtn" class="p-2 sm:p-2.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/40 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white border border-royal-200 dark:border-crimson-800 transition-all duration-200 hover:scale-105 text-sm" title="تبديل الوضع الداكن والمضيء">
+                <button id="themeToggleBtn" type="button" class="p-2 sm:p-2.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/40 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white border border-royal-200 dark:border-crimson-800 transition-all duration-200 hover:scale-105 text-sm" title="تبديل الوضع الداكن والمضيء">
                     <span id="themeIcon">☀️</span>
                 </button>
             </div>
@@ -260,8 +260,8 @@
                 <div class="flex flex-col gap-1.5">
                     <span class="text-xs font-bold text-royal-700 dark:text-crimson-400">طريقة عرض السورة</span>
                     <div class="grid grid-cols-2 gap-1.5 bg-nescafe-100 dark:bg-darkcard p-1 rounded-xl border border-nescafe-200 dark:border-darkborder">
-                        <button id="modeVersesBtn" class="py-1.5 px-2 rounded-lg text-xs font-bold transition bg-royal-600 dark:bg-crimson-600 text-white">آيات منفصلة</button>
-                        <button id="modeMushafBtn" class="py-1.5 px-2 rounded-lg text-xs font-bold transition text-[#111111] dark:text-nescafe-400">سورة متصلة</button>
+                        <button id="modeVersesBtn" type="button" class="py-1.5 px-2 rounded-lg text-xs font-bold transition bg-royal-600 dark:bg-crimson-600 text-white">آيات منفصلة</button>
+                        <button id="modeMushafBtn" type="button" class="py-1.5 px-2 rounded-lg text-xs font-bold transition text-[#111111] dark:text-nescafe-400">سورة متصلة</button>
                     </div>
                 </div>
 
@@ -269,11 +269,11 @@
                 <div class="flex flex-col gap-1.5">
                     <span class="text-xs font-bold text-royal-700 dark:text-crimson-400">حجم خط المصحف (<span id="fontSizeLabel">32px</span>)</span>
                     <div class="flex items-center gap-2 bg-nescafe-100 dark:bg-darkcard p-1 rounded-xl border border-nescafe-200 dark:border-darkborder">
-                        <button id="decreaseFontBtn" class="flex-1 py-1.5 rounded-lg hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 font-bold text-sm transition" title="تصغير الخط">
+                        <button id="decreaseFontBtn" type="button" class="flex-1 py-1.5 rounded-lg hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 font-bold text-sm transition" title="تصغير الخط">
                             −
                         </button>
                         <span class="text-xs font-semibold px-2 text-[#111111] dark:text-nescafe-400">أ أ</span>
-                        <button id="increaseFontBtn" class="flex-1 py-1.5 rounded-lg hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 font-bold text-sm transition" title="تكبير الخط">
+                        <button id="increaseFontBtn" type="button" class="flex-1 py-1.5 rounded-lg hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 font-bold text-sm transition" title="تكبير الخط">
                             +
                         </button>
                     </div>
@@ -282,7 +282,7 @@
                 <!-- Tafsir Toggle -->
                 <div class="flex flex-col gap-1.5">
                     <span class="text-xs font-bold text-royal-700 dark:text-crimson-400">التفسير الميسر</span>
-                    <button id="toggleAllTafsirBtn" class="py-2 px-3 rounded-xl bg-nescafe-100 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition">
+                    <button id="toggleAllTafsirBtn" type="button" class="py-2 px-3 rounded-xl bg-nescafe-100 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition">
                         <span>📚</span>
                         <span id="toggleAllTafsirText">إظهار التفسير لكل الآيات</span>
                     </button>
@@ -305,7 +305,7 @@
                 <span>🗂️</span>
                 <h2 class="font-extrabold text-base text-[#111111] dark:text-nescafe-300">فهرس سور القرآن الكريم</h2>
             </div>
-            <button id="closeSidebarBtn" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
+            <button id="closeSidebarBtn" type="button" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
                 ✕
             </button>
         </div>
@@ -316,9 +316,9 @@
                 <span class="absolute right-3 top-2.5 text-sm">🔍</span>
             </div>
             <div class="flex items-center gap-1.5">
-                <button data-filter="all" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-royal-600 dark:bg-crimson-600 text-white transition">الكل</button>
-                <button data-filter="Meccan" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-nescafe-100 dark:bg-darkelevated text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent transition">مكية</button>
-                <button data-filter="Medinan" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-nescafe-100 dark:bg-darkelevated text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent transition">مدنية</button>
+                <button data-filter="all" type="button" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-royal-600 dark:bg-crimson-600 text-white transition">الكل</button>
+                <button data-filter="Meccan" type="button" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-nescafe-100 dark:bg-darkelevated text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent transition">مكية</button>
+                <button data-filter="Medinan" type="button" class="sidebar-filter-btn flex-1 py-1.5 rounded-lg text-xs font-bold bg-nescafe-100 dark:bg-darkelevated text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent transition">مدنية</button>
             </div>
         </div>
 
@@ -367,9 +367,9 @@
             <!-- Filter Tabs & Reciter Selector -->
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
                 <div class="flex flex-wrap items-center gap-2">
-                    <button data-home-filter="all" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-royal-600 dark:bg-crimson-600 text-white shadow-xs transition">جميع السور (١١٤)</button>
-                    <button data-home-filter="Meccan" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-nescafe-50 dark:bg-darkcard text-[#111111] dark:text-nescafe-400 border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 transition">مكية</button>
-                    <button data-home-filter="Medinan" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-nescafe-50 dark:bg-darkcard text-[#111111] dark:text-nescafe-400 border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 transition">مدنية</button>
+                    <button data-home-filter="all" type="button" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-royal-600 dark:bg-crimson-600 text-white shadow-xs transition">جميع السور (١١٤)</button>
+                    <button data-home-filter="Meccan" type="button" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-nescafe-50 dark:bg-darkcard text-[#111111] dark:text-nescafe-400 border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 transition">مكية</button>
+                    <button data-home-filter="Medinan" type="button" class="home-filter-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-nescafe-50 dark:bg-darkcard text-[#111111] dark:text-nescafe-400 border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 transition">مدنية</button>
                 </div>
 
                 <div class="flex items-center justify-between sm:justify-start gap-2 bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-400 dark:hover:border-crimson-600 rounded-xl px-3 py-2 sm:py-1.5 transition w-full md:w-auto">
@@ -396,24 +396,24 @@
         <section id="quranReaderView" class="hidden space-y-6">
             <!-- Top Navigation Breadcrumb & Surah Controls -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <button id="backToSurahsBtn" class="w-full sm:w-auto justify-center sm:justify-start inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 hover:bg-royal-50 dark:hover:bg-crimson-900/20 text-sm font-bold text-[#111111] dark:text-nescafe-400 transition-all duration-200 shadow-2xs">
+                <button id="backToSurahsBtn" type="button" class="w-full sm:w-auto justify-center sm:justify-start inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 hover:bg-royal-50 dark:hover:bg-crimson-900/20 text-sm font-bold text-[#111111] dark:text-nescafe-400 transition-all duration-200 shadow-2xs">
                     <span>→</span>
                     <span>فهرس السور</span>
                 </button>
 
                 <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2 w-full sm:w-auto">
                     <div class="flex-1 sm:flex-initial inline-flex items-center justify-center rounded-xl bg-nescafe-50 dark:bg-darkcard p-1 border border-nescafe-200 dark:border-darkborder shadow-2xs" title="تبديل طريقة عرض السورة">
-                        <button id="quickContinuousBtn" class="flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 flex items-center gap-1.5">
+                        <button id="quickContinuousBtn" type="button" class="flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 flex items-center gap-1.5">
                             <span>📖</span>
                             <span>سورة متصلة</span>
                         </button>
-                        <button id="quickSeparateBtn" class="flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 flex items-center gap-1.5">
+                        <button id="quickSeparateBtn" type="button" class="flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 flex items-center gap-1.5">
                             <span>📑</span>
                             <span>آيات منفصلة</span>
                         </button>
                     </div>
 
-                    <button id="playFullSurahBtn" class="btn-glow w-full sm:w-auto justify-center inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-royal-600 hover:bg-royal-700 dark:bg-crimson-600 dark:hover:bg-crimson-500 text-white text-sm font-bold shadow-sm">
+                    <button id="playFullSurahBtn" type="button" class="btn-glow w-full sm:w-auto justify-center inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-royal-600 hover:bg-royal-700 dark:bg-crimson-600 dark:hover:bg-crimson-500 text-white text-sm font-bold shadow-sm">
                         <span>▶</span>
                         <span>استماع للسورة كاملة</span>
                     </button>
@@ -446,11 +446,11 @@
 
             <!-- Prev / Next Surah Footer Navigation -->
             <div class="flex items-center justify-between gap-3 pt-2">
-                <button id="prevSurahBtn" class="flex-1 py-3 px-4 rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 font-bold text-sm text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:pointer-events-none">
+                <button id="prevSurahBtn" type="button" class="flex-1 py-3 px-4 rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 font-bold text-sm text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:pointer-events-none">
                     <span>→</span>
                     <span>السورة السابقة</span>
                 </button>
-                <button id="nextSurahBtn" class="flex-1 py-3 px-4 rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 font-bold text-sm text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:pointer-events-none">
+                <button id="nextSurahBtn" type="button" class="flex-1 py-3 px-4 rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 font-bold text-sm text-[#111111] dark:text-nescafe-300 flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:pointer-events-none">
                     <span>السورة التالية</span>
                     <span>←</span>
                 </button>
@@ -514,11 +514,11 @@
 
             <!-- Hadith Pagination -->
             <div id="hadithPagination" class="hidden flex items-center justify-center gap-3 pt-2">
-                <button id="hadithPrevPageBtn" class="px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 disabled:opacity-40 transition">
+                <button id="hadithPrevPageBtn" type="button" class="px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 disabled:opacity-40 transition">
                     → السابق
                 </button>
                 <span id="hadithPageInfo" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-royal-100/70 dark:bg-crimson-900/30 text-royal-700 dark:text-crimson-400">صفحة ١</span>
-                <button id="hadithNextPageBtn" class="px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 disabled:opacity-40 transition">
+                <button id="hadithNextPageBtn" type="button" class="px-4 py-2 rounded-xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-bold text-[#111111] dark:text-nescafe-300 disabled:opacity-40 transition">
                     التالي ←
                 </button>
             </div>
@@ -528,12 +528,12 @@
     <!-- ====================================================================== -->
     <!-- STICKY AUDIO PLAYER FOOTER                                             -->
     <!-- ====================================================================== -->
-    <footer id="audioPlayerBar" style="position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999;" class="bg-nescafe-50 dark:bg-darkcard border-t-2 border-royal-600 dark:border-crimson-600 shadow-[0_-8px_30px_rgba(0,0,0,0.22)]">
+    <footer id="audioPlayerBar" class="fixed bottom-0 left-0 right-0 z-40 bg-nescafe-50 dark:bg-darkcard border-t-2 border-royal-600 dark:border-crimson-600 shadow-[0_-8px_30px_rgba(0,0,0,0.22)]">
         <div class="max-w-7xl mx-auto px-2.5 sm:px-6 py-2 sm:py-3">
             <!-- Progress Scrubber -->
             <div class="flex items-center gap-2 sm:gap-3 mb-1.5 sm:mb-2">
                 <span id="audioCurrentTime" class="text-[11px] font-mono font-bold text-[#111111]/75 dark:text-nescafe-400/80 w-10 text-center">00:00</span>
-                <input id="audioSeekBar" type="range" min="0" max="100" value="0" step="0.1" style="--seek-progress: 0%;" class="flex-1 h-2 rounded-lg appearance-none cursor-pointer bg-crimson-600 dark:bg-crimson-500 accent-crimson-600 dark:accent-crimson-400" />
+                <input id="audioSeekBar" type="range" min="0" max="100" value="0" step="0.1" style="--seek-progress: 0%;" class="flex-1 h-2 rounded-lg appearance-none cursor-pointer accent-crimson-600 dark:accent-crimson-400" />
                 <span id="audioDuration" class="text-[11px] font-mono font-bold text-[#111111]/75 dark:text-nescafe-400/80 w-10 text-center">00:00</span>
             </div>
 
@@ -551,19 +551,19 @@
 
                 <!-- Main Playback Controls -->
                 <div class="flex items-center justify-center gap-1.5 sm:gap-2.5 shrink-0">
-                    <button id="prevTrackBtn" class="px-2.5 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 transition text-xs sm:text-sm font-bold" title="السابق">
+                    <button id="prevTrackBtn" type="button" class="px-2.5 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 transition text-xs sm:text-sm font-bold" title="السابق">
                         ⏭
                     </button>
 
-                    <button id="playPauseBtn" class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-royal-600 hover:bg-royal-700 dark:bg-crimson-600 dark:hover:bg-crimson-500 text-white flex items-center justify-center shadow-md btn-glow transition text-sm sm:text-base font-bold" title="تشغيل / إيقاف مؤقت">
+                    <button id="playPauseBtn" type="button" class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-royal-600 hover:bg-royal-700 dark:bg-crimson-600 dark:hover:bg-crimson-500 text-white flex items-center justify-center shadow-md btn-glow transition text-sm sm:text-base font-bold" title="تشغيل / إيقاف مؤقت">
                         <span id="playPauseIcon">▶</span>
                     </button>
 
-                    <button id="nextTrackBtn" class="px-2.5 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 transition text-xs sm:text-sm font-bold" title="التالي">
+                    <button id="nextTrackBtn" type="button" class="px-2.5 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-100 dark:hover:bg-crimson-900/40 text-[#111111] dark:text-nescafe-300 transition text-xs sm:text-sm font-bold" title="التالي">
                         ⏮
                     </button>
 
-                    <button id="repeatModeBtn" class="px-2.5 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder text-xs font-bold text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 transition flex items-center gap-1" title="وضع التكرار">
+                    <button id="repeatModeBtn" type="button" class="px-2.5 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder text-xs font-bold text-[#111111] dark:text-nescafe-400 hover:border-royal-500 dark:hover:border-crimson-500 transition flex items-center gap-1" title="وضع التكرار">
                         <span>🔁</span>
                         <span id="repeatModeLabel" class="hidden sm:inline">عادي</span>
                     </button>
@@ -573,7 +573,7 @@
                 <div class="flex items-center justify-between sm:justify-end gap-2 w-full sm:w-auto sm:flex-1 sm:max-w-sm pt-1 sm:pt-0 border-t sm:border-t-0 border-nescafe-200/70 dark:border-darkborder/70">
                     <select id="reciterSelectPlayer" class="flex-1 sm:flex-initial max-w-[210px] py-1.5 px-2.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder text-xs font-bold text-[#111111] dark:text-nescafe-300 focus:outline-none focus:border-royal-600 dark:focus:border-crimson-500 truncate"></select>
 
-                    <button id="playbackSpeedBtn" class="px-2.5 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-mono font-bold text-royal-700 dark:text-crimson-400 transition shrink-0" title="سرعة التلاوة">
+                    <button id="playbackSpeedBtn" type="button" class="px-2.5 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder hover:border-royal-500 dark:hover:border-crimson-500 text-xs font-mono font-bold text-royal-700 dark:text-crimson-400 transition shrink-0" title="سرعة التلاوة">
                         1x
                     </button>
                 </div>
@@ -594,7 +594,7 @@
                     <span>🔍</span>
                     <h3 class="font-extrabold text-base text-[#111111] dark:text-nescafe-300">البحث في آيات القرآن الكريم</h3>
                 </div>
-                <button id="closeSearchModalBtn" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
+                <button id="closeSearchModalBtn" type="button" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
                     ✕
                 </button>
             </div>
@@ -622,7 +622,7 @@
                     <span>🔖</span>
                     <h3 class="font-extrabold text-base text-[#111111] dark:text-nescafe-300">الآيات المحفوظة</h3>
                 </div>
-                <button id="closeBookmarksModalBtn" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
+                <button id="closeBookmarksModalBtn" type="button" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
                     ✕
                 </button>
             </div>
@@ -640,11 +640,11 @@
                     <h3 id="modalHadithTitle" class="font-extrabold text-sm sm:text-base text-[#111111] dark:text-nescafe-300 truncate">تفاصيل الحديث والمصدر</h3>
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
-                    <button id="copyHadithBtn" class="px-3 py-1.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/35 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white text-xs font-bold transition flex items-center gap-1.5" title="نسخ الحديث بمصدره">
+                    <button id="copyHadithBtn" type="button" class="px-3 py-1.5 rounded-xl bg-royal-100/80 dark:bg-crimson-900/35 hover:bg-royal-600 dark:hover:bg-crimson-600 text-royal-700 dark:text-crimson-400 hover:text-white text-xs font-bold transition flex items-center gap-1.5" title="نسخ الحديث بمصدره">
                         <span>📋</span>
                         <span class="hidden sm:inline">نسخ</span>
                     </button>
-                    <button id="closeHadithModalBtn" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
+                    <button id="closeHadithModalBtn" type="button" class="p-2 rounded-xl hover:bg-nescafe-200/70 dark:hover:bg-darkelevated text-[#111111] dark:text-nescafe-400 transition font-bold">
                         ✕
                     </button>
                 </div>
@@ -669,8 +669,41 @@
     <!-- ====================================================================== -->
     <script>
         // ====================================================================
-        // 1. STATE & CONSTANTS
+        // 1. SAFE STORAGE & STATE
         // ====================================================================
+        function safeGetStorage(key, fallback = null) {
+            try {
+                const val = localStorage.getItem(key);
+                return val !== null ? val : fallback;
+            } catch (err) {
+                return fallback;
+            }
+        }
+
+        function safeSetStorage(key, value) {
+            try {
+                localStorage.setItem(key, value);
+            } catch (err) {
+                // Ignore storage quota or privacy-mode errors
+            }
+        }
+
+        function safeParseJson(raw, fallback) {
+            try {
+                const parsed = JSON.parse(raw);
+                return parsed ?? fallback;
+            } catch (err) {
+                return fallback;
+            }
+        }
+
+        function escapeJsSingleQuote(str) {
+            return String(str ?? '')
+                .replace(/\\/g, '\\\\')
+                .replace(/'/g, "\\'")
+                .replace(/\r?\n/g, ' ');
+        }
+
         const RECITERS = [
             { id: 'ar.alafasy', name: 'مشاري راشد العفاسي', mp3quranSlug: 'afs' },
             { id: 'ar.husary', name: 'محمود خليل الحصري', mp3quranSlug: 'husr' },
@@ -682,8 +715,10 @@
             { id: 'ar.saoodshuraim', name: 'سعود الشريم', mp3quranSlug: 'shur' },
         ];
 
+        const parsedFontSize = parseInt(safeGetStorage('quran_font_size', '32'), 10);
+
         const state = {
-            theme: localStorage.getItem('quran_theme') || 'dark',
+            theme: safeGetStorage('quran_theme', 'dark'),
             activeSection: 'quran', // 'quran' | 'hadith'
             surahs: [],
             currentSurahNumber: null,
@@ -691,13 +726,13 @@
             currentSurahTafsir: [],
             homeFilter: 'all',
             sidebarFilter: 'all',
-            readingMode: localStorage.getItem('quran_reading_mode') || 'mushaf', // 'verses' | 'mushaf'
-            fontSize: parseInt(localStorage.getItem('quran_font_size') || '32', 10),
+            readingMode: safeGetStorage('quran_reading_mode', 'mushaf'), // 'verses' | 'mushaf'
+            fontSize: Number.isFinite(parsedFontSize) ? parsedFontSize : 32,
             showAllTafsir: false,
             openTafsirVerses: new Set(),
-            reciterId: localStorage.getItem('quran_reciter') || RECITERS[0].id,
-            bookmarks: JSON.parse(localStorage.getItem('quran_bookmarks') || '[]'),
-            lastRead: JSON.parse(localStorage.getItem('quran_last_read') || 'null'),
+            reciterId: safeGetStorage('quran_reciter', RECITERS[0].id),
+            bookmarks: safeParseJson(safeGetStorage('quran_bookmarks', '[]'), []),
+            lastRead: safeParseJson(safeGetStorage('quran_last_read', 'null'), null),
 
             // Audio playback state
             playlist: [],
@@ -894,7 +929,7 @@
                 el.html.classList.remove('dark');
                 el.themeIcon.textContent = '🌙';
             }
-            localStorage.setItem('quran_theme', state.theme);
+            safeSetStorage('quran_theme', state.theme);
         }
 
         function updateReadingModeButtons() {
@@ -919,7 +954,7 @@
 
         function setReadingMode(mode) {
             state.readingMode = mode;
-            localStorage.setItem('quran_reading_mode', mode);
+            safeSetStorage('quran_reading_mode', mode);
             updateReadingModeButtons();
             if (state.currentSurahVerses.length > 0) {
                 renderSurahVerses();
@@ -929,7 +964,7 @@
 
         function updateFontSize(newSize) {
             state.fontSize = Math.min(54, Math.max(22, newSize));
-            localStorage.setItem('quran_font_size', String(state.fontSize));
+            safeSetStorage('quran_font_size', String(state.fontSize));
             el.fontSizeLabel.textContent = `${state.fontSize}px`;
             document.querySelectorAll('.quran-ayah-text').forEach((node) => {
                 node.style.fontSize = `${state.fontSize}px`;
@@ -1002,7 +1037,7 @@
                 el.surahsGrid.innerHTML = `
                     <div class="col-span-full py-12 text-center space-y-3 rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder">
                         <p class="text-sm font-bold text-crimson-600 dark:text-crimson-400">تعذر تحميل فهرس السور. يرجى التحقق من الاتصال بالإنترنت.</p>
-                        <button onclick="loadSurahs()" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
+                        <button type="button" onclick="loadSurahs()" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
                     </div>`;
             }
         }
@@ -1024,7 +1059,7 @@
                 .map((s) => {
                     const revAr = s.revelationType === 'Meccan' ? 'مكية' : 'مدنية';
                     return `
-                        <button onclick="openSurah(${s.number})" class="interactive-card text-right w-full rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder p-4 flex items-center justify-between gap-3 group">
+                        <button type="button" onclick="openSurah(${s.number})" class="interactive-card text-right w-full rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder p-4 flex items-center justify-between gap-3 group">
                             <div class="flex items-center gap-3.5 min-w-0">
                                 <div class="w-11 h-11 rounded-2xl bg-royal-100/80 dark:bg-crimson-900/35 text-royal-700 dark:text-crimson-400 font-extrabold text-sm flex items-center justify-center border border-royal-200/70 dark:border-crimson-800/40 group-hover:bg-royal-600 dark:group-hover:bg-crimson-600 group-hover:text-white transition shrink-0">
                                     ${toArabicDigits(s.number)}
@@ -1060,7 +1095,7 @@
                 .map((s) => {
                     const active = s.number === state.currentSurahNumber;
                     return `
-                        <button onclick="openSurah(${s.number}); closeSidebar();" class="w-full text-right px-3.5 py-2.5 rounded-xl flex items-center justify-between transition ${
+                        <button type="button" onclick="openSurah(${s.number}); closeSidebar();" class="w-full text-right px-3.5 py-2.5 rounded-xl flex items-center justify-between transition ${
                             active
                                 ? 'bg-royal-600 dark:bg-crimson-600 text-white font-bold'
                                 : 'hover:bg-royal-100/70 dark:hover:bg-crimson-900/30 text-[#111111] dark:text-nescafe-300'
@@ -1097,7 +1132,7 @@
                 ayahNumberInSurah,
                 updatedAt: new Date().toLocaleDateString('ar-EG'),
             };
-            localStorage.setItem('quran_last_read', JSON.stringify(state.lastRead));
+            safeSetStorage('quran_last_read', JSON.stringify(state.lastRead));
             renderLastReadCard();
         }
 
@@ -1117,10 +1152,34 @@
                         <p class="font-extrabold text-base text-[#111111] dark:text-nescafe-300">${state.lastRead.surahName}</p>
                         <p class="text-xs text-[#111111]/70 dark:text-nescafe-400/75 font-semibold">الآية رقم (${toArabicDigits(state.lastRead.ayahNumberInSurah)}) • ${state.lastRead.updatedAt}</p>
                     </div>
-                    <button onclick="openSurah(${state.lastRead.surahNumber}, ${state.lastRead.ayahNumberInSurah})" class="btn-glow px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold shrink-0">
+                    <button type="button" onclick="openSurah(${state.lastRead.surahNumber}, ${state.lastRead.ayahNumberInSurah})" class="btn-glow px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold shrink-0">
                         متابعة القراءة
                     </button>
                 </div>`;
+        }
+
+        async function fetchSurahVersesData(surahNumber) {
+            const [quranRes, tafsirRes] = await Promise.all([
+                fetch(`https://api.alquran.cloud/v1/surah/${surahNumber}/quran-uthmani`),
+                fetch(`https://api.alquran.cloud/v1/surah/${surahNumber}/ar.muyassar`),
+            ]);
+
+            const quranJson = await quranRes.json();
+            const tafsirJson = await tafsirRes.json();
+
+            if (quranJson.code !== 200) throw new Error('Failed loading surah');
+
+            let ayahs = quranJson.data.ayahs || [];
+            const tafsirAyahs = tafsirJson.code === 200 ? tafsirJson.data.ayahs || [] : [];
+
+            if (surahNumber !== 1 && ayahs.length > 0) {
+                const basmalaPrefix = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ';
+                if (ayahs[0].text.startsWith(basmalaPrefix)) {
+                    ayahs[0] = { ...ayahs[0], text: ayahs[0].text.slice(basmalaPrefix.length) };
+                }
+            }
+
+            return { ayahs, tafsirAyahs };
         }
 
         async function openSurah(surahNumber, scrollToAyah = null) {
@@ -1151,26 +1210,7 @@
                         <p class="text-sm font-bold text-[#111111]/70 dark:text-nescafe-400">جاري تحميل آيات السورة والتفسير...</p>
                     </div>`;
 
-                const [quranRes, tafsirRes] = await Promise.all([
-                    fetch(`https://api.alquran.cloud/v1/surah/${surahNumber}/quran-uthmani`),
-                    fetch(`https://api.alquran.cloud/v1/surah/${surahNumber}/ar.muyassar`),
-                ]);
-
-                const quranJson = await quranRes.json();
-                const tafsirJson = await tafsirRes.json();
-
-                if (quranJson.code !== 200) throw new Error('Failed loading surah');
-
-                let ayahs = quranJson.data.ayahs || [];
-                const tafsirAyahs = tafsirJson.code === 200 ? tafsirJson.data.ayahs || [] : [];
-
-                if (surahNumber !== 1 && ayahs.length > 0) {
-                    const basmalaPrefix = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ';
-                    if (ayahs[0].text.startsWith(basmalaPrefix)) {
-                        ayahs[0] = { ...ayahs[0], text: ayahs[0].text.slice(basmalaPrefix.length) };
-                    }
-                }
-
+                const { ayahs, tafsirAyahs } = await fetchSurahVersesData(surahNumber);
                 state.currentSurahVerses = ayahs;
                 state.currentSurahTafsir = tafsirAyahs;
 
@@ -1192,7 +1232,7 @@
                 el.versesContainer.innerHTML = `
                     <div class="p-8 text-center rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder space-y-3">
                         <p class="text-sm font-bold text-crimson-600 dark:text-crimson-400">حدث خطأ أثناء تحميل السورة.</p>
-                        <button onclick="openSurah(${surahNumber})" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
+                        <button type="button" onclick="openSurah(${surahNumber})" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
                     </div>`;
             }
         }
@@ -1200,11 +1240,12 @@
         function renderSurahVerses() {
             const surahNum = state.currentSurahNumber;
             const surahName = state.surahs.find((s) => s.number === surahNum)?.name || '';
+            const safeSurahName = escapeJsSingleQuote(surahName);
 
             if (state.readingMode === 'mushaf') {
                 const inlineHtml = state.currentSurahVerses
                     .map((ayah) => {
-                        const safeText = ayah.text.replace(/'/g, "\\'");
+                        const safeText = escapeJsSingleQuote(ayah.text);
                         return `
                             <span id="ayah-el-${surahNum}-${ayah.numberInSurah}" onclick="openContinuousAyahSheet(${surahNum}, ${ayah.numberInSurah}, '${safeText}')" class="quran-ayah-text quran-text cursor-pointer hover:text-royal-700 dark:hover:text-crimson-400 transition" style="font-size:${state.fontSize}px" title="انقر للاستماع أو عرض التفسير والحفظ">
                                 ${ayah.text}
@@ -1233,7 +1274,8 @@
                         (b) => b.surahNumber === surahNum && b.ayahNumber === ayah.numberInSurah
                     );
                     const showTafsir = state.showAllTafsir || state.openTafsirVerses.has(ayah.numberInSurah);
-                    const escapedText = ayah.text.replace(/'/g, "\\'").replace(/"/g, '&quot;');
+                    const safeText = escapeJsSingleQuote(ayah.text);
+                    const safeCopyText = escapeJsSingleQuote(`${ayah.text} (${surahName}: ${toArabicDigits(ayah.numberInSurah)})`);
 
                     return `
                         <article id="ayah-el-${surahNum}-${ayah.numberInSurah}" class="interactive-card rounded-3xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder p-4 sm:p-6 shadow-2xs">
@@ -1243,23 +1285,23 @@
                                 </span>
 
                                 <div class="flex flex-wrap items-center gap-1.5">
-                                    <button onclick="playSingleAyah(${surahNum}, ${ayah.numberInSurah})" class="px-3 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-600 dark:hover:bg-crimson-600 text-[#111111] dark:text-nescafe-300 hover:text-white text-xs font-bold transition flex items-center gap-1" title="استماع للآية">
+                                    <button type="button" onclick="playSingleAyah(${surahNum}, ${ayah.numberInSurah})" class="px-3 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:bg-royal-600 dark:hover:bg-crimson-600 text-[#111111] dark:text-nescafe-300 hover:text-white text-xs font-bold transition flex items-center gap-1" title="استماع للآية">
                                         <span>▶</span>
                                         <span>استماع</span>
                                     </button>
 
-                                    <button onclick="toggleSingleTafsir(${ayah.numberInSurah})" class="px-3 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent text-xs font-bold text-[#111111] dark:text-nescafe-300 transition flex items-center gap-1" title="التفسير الميسر">
+                                    <button type="button" onclick="toggleSingleTafsir(${ayah.numberInSurah})" class="px-3 py-1.5 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:border-royal-500 dark:hover:border-crimson-500 border border-transparent text-xs font-bold text-[#111111] dark:text-nescafe-300 transition flex items-center gap-1" title="التفسير الميسر">
                                         <span>📚</span>
                                         <span>تفسير</span>
                                     </button>
 
-                                    <button onclick="toggleBookmark(${surahNum}, '${surahName.replace(/'/g, "\\'")}', ${ayah.numberInSurah}, '${escapedText}')" class="p-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:text-royal-600 dark:hover:text-crimson-400 text-xs transition ${
+                                    <button type="button" onclick="toggleBookmark(${surahNum}, '${safeSurahName}', ${ayah.numberInSurah}, '${safeText}')" class="p-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:text-royal-600 dark:hover:text-crimson-400 text-xs transition ${
                                         isBookmarked ? 'text-royal-600 dark:text-crimson-500 font-bold' : 'text-[#111111]/70 dark:text-nescafe-400/70'
                                     }" title="حفظ الآية">
                                         ${isBookmarked ? '🔖' : '📑'}
                                     </button>
 
-                                    <button onclick="copyToClipboard('${escapedText} (${surahName}: ${toArabicDigits(ayah.numberInSurah)})', 'تم نسخ الآية')" class="p-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:text-royal-600 dark:hover:text-crimson-400 text-[#111111]/70 dark:text-nescafe-400/70 text-xs transition" title="نسخ الآية">
+                                    <button type="button" onclick="copyToClipboard('${safeCopyText}', 'تم نسخ الآية')" class="p-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated hover:text-royal-600 dark:hover:text-crimson-400 text-[#111111]/70 dark:text-nescafe-400/70 text-xs transition" title="نسخ الآية">
                                         📋
                                     </button>
                                 </div>
@@ -1285,6 +1327,8 @@
 
         function openContinuousAyahSheet(surahNum, ayahNum, ayahText) {
             const surahName = state.surahs.find((s) => s.number === surahNum)?.name || '';
+            const safeSurahName = escapeJsSingleQuote(surahName);
+            const safeAyahText = escapeJsSingleQuote(ayahText);
             const tafsirItem = state.currentSurahTafsir.find((t) => t.numberInSurah === ayahNum);
             saveLastRead(surahNum, ayahNum);
 
@@ -1298,11 +1342,11 @@
                     </div>
 
                     <div class="flex flex-wrap items-center gap-2">
-                        <button onclick="playSingleAyah(${surahNum}, ${ayahNum}); closeHadithModal();" class="btn-glow px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold flex items-center gap-1.5">
+                        <button type="button" onclick="playSingleAyah(${surahNum}, ${ayahNum}); closeHadithModal();" class="btn-glow px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold flex items-center gap-1.5">
                             <span>▶</span>
                             <span>استماع للآية</span>
                         </button>
-                        <button onclick="toggleBookmark(${surahNum}, '${surahName.replace(/'/g, "\\'")}', ${ayahNum}, '${ayahText.replace(/'/g, "\\'")}');" class="px-4 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder text-xs font-bold text-[#111111] dark:text-nescafe-300 flex items-center gap-1.5">
+                        <button type="button" onclick="toggleBookmark(${surahNum}, '${safeSurahName}', ${ayahNum}, '${safeAyahText}');" class="px-4 py-2 rounded-xl bg-nescafe-100 dark:bg-darkelevated border border-nescafe-200 dark:border-darkborder text-xs font-bold text-[#111111] dark:text-nescafe-300 flex items-center gap-1.5">
                             <span>🔖</span>
                             <span>حفظ في المفضلة</span>
                         </button>
@@ -1349,7 +1393,7 @@
                 state.bookmarks.unshift({ surahNumber, surahName, ayahNumber, ayahText });
                 showToast('تم حفظ الآية في المفضلة');
             }
-            localStorage.setItem('quran_bookmarks', JSON.stringify(state.bookmarks));
+            safeSetStorage('quran_bookmarks', JSON.stringify(state.bookmarks));
             updateBookmarkBadge();
             if (state.currentSurahNumber === surahNumber && state.readingMode === 'verses') {
                 renderSurahVerses();
@@ -1372,8 +1416,8 @@
                             <div class="flex items-center justify-between">
                                 <span class="text-xs font-extrabold text-royal-700 dark:text-crimson-400">${b.surahName} — آية (${toArabicDigits(b.ayahNumber)})</span>
                                 <div class="flex items-center gap-2">
-                                    <button onclick="openSurah(${b.surahNumber}, ${b.ayahNumber}); closeBookmarksModal();" class="text-xs font-bold text-royal-600 dark:text-crimson-400 hover:underline">الذهاب للآية</button>
-                                    <button onclick="removeBookmarkByIndex(${i})" class="text-xs text-crimson-600 dark:text-crimson-400 hover:opacity-80" title="حذف">
+                                    <button type="button" onclick="openSurah(${b.surahNumber}, ${b.ayahNumber}); closeBookmarksModal();" class="text-xs font-bold text-royal-600 dark:text-crimson-400 hover:underline">الذهاب للآية</button>
+                                    <button type="button" onclick="removeBookmarkByIndex(${i})" class="text-xs text-crimson-600 dark:text-crimson-400 hover:opacity-80" title="حذف">
                                         🗑️
                                     </button>
                                 </div>
@@ -1388,7 +1432,7 @@
 
         function removeBookmarkByIndex(index) {
             state.bookmarks.splice(index, 1);
-            localStorage.setItem('quran_bookmarks', JSON.stringify(state.bookmarks));
+            safeSetStorage('quran_bookmarks', JSON.stringify(state.bookmarks));
             updateBookmarkBadge();
             openBookmarksModal();
         }
@@ -1419,7 +1463,7 @@
                     .slice(0, 40)
                     .map(
                         (m) => `
-                        <button onclick="openSurah(${m.surah.number}, ${m.numberInSurah}); closeSearchModal();" class="w-full text-right p-3.5 rounded-2xl bg-nescafe-100 dark:bg-darkelevated hover:border-royal-500 dark:hover:border-crimson-500 border border-nescafe-200 dark:border-darkborder transition space-y-1.5 block">
+                        <button type="button" onclick="openSurah(${m.surah.number}, ${m.numberInSurah}); closeSearchModal();" class="w-full text-right p-3.5 rounded-2xl bg-nescafe-100 dark:bg-darkelevated hover:border-royal-500 dark:hover:border-crimson-500 border border-nescafe-200 dark:border-darkborder transition space-y-1.5 block">
                             <div class="flex items-center justify-between text-xs font-bold text-royal-700 dark:text-crimson-400">
                                 <span>${m.surah.name}</span>
                                 <span>آية (${toArabicDigits(m.numberInSurah)})</span>
@@ -1459,7 +1503,7 @@
             el.audioElement.src = state.playlist[0].url;
         }
 
-        function playFullSurah(surahNumber) {
+        async function playFullSurah(surahNumber) {
             const targetSurahNum = surahNumber || state.currentSurahNumber || 1;
             const surahMeta = state.surahs.find((s) => s.number === targetSurahNum);
             const reciter = getReciterById(state.reciterId);
@@ -1473,22 +1517,40 @@
                     url: getAyahAudioUrl(state.reciterId, targetSurahNum, a.numberInSurah),
                 }));
                 playTrackAtIndex(0);
-            } else {
-                const sPad = String(targetSurahNum).padStart(3, '0');
-                state.playlist = [
-                    {
-                        surah: targetSurahNum,
-                        ayah: null,
-                        title: `${surahMeta?.name || `سورة ${targetSurahNum}`} (تلاوة كاملة)`,
-                        sub: reciter.name,
-                        url: `https://server8.mp3quran.net/${reciter.mp3quranSlug}/${sPad}.mp3`,
-                    },
-                ];
-                playTrackAtIndex(0);
+                return;
             }
+
+            try {
+                const { ayahs } = await fetchSurahVersesData(targetSurahNum);
+                if (ayahs.length > 0) {
+                    state.playlist = ayahs.map((a) => ({
+                        surah: targetSurahNum,
+                        ayah: a.numberInSurah,
+                        title: `${surahMeta?.name || `سورة ${targetSurahNum}`} — آية (${toArabicDigits(a.numberInSurah)})`,
+                        sub: reciter.name,
+                        url: getAyahAudioUrl(state.reciterId, targetSurahNum, a.numberInSurah),
+                    }));
+                    playTrackAtIndex(0);
+                    return;
+                }
+            } catch (err) {
+                // Fallback to full surah stream if verse list fetch fails
+            }
+
+            const sPad = String(targetSurahNum).padStart(3, '0');
+            state.playlist = [
+                {
+                    surah: targetSurahNum,
+                    ayah: null,
+                    title: `${surahMeta?.name || `سورة ${targetSurahNum}`} (تلاوة كاملة)`,
+                    sub: reciter.name,
+                    url: `https://server8.mp3quran.net/${reciter.mp3quranSlug}/${sPad}.mp3`,
+                },
+            ];
+            playTrackAtIndex(0);
         }
 
-        function playSingleAyah(surahNumber, ayahInSurah) {
+        async function playSingleAyah(surahNumber, ayahInSurah) {
             const surahMeta = state.surahs.find((s) => s.number === surahNumber);
             const reciter = getReciterById(state.reciterId);
 
@@ -1502,18 +1564,36 @@
                 }));
                 const startIdx = Math.max(0, ayahInSurah - 1);
                 playTrackAtIndex(startIdx);
-            } else {
-                state.playlist = [
-                    {
-                        surah: surahNumber,
-                        ayah: ayahInSurah,
-                        title: `${surahMeta?.name || `سورة ${surahNumber}`} — آية (${toArabicDigits(ayahInSurah)})`,
-                        sub: reciter.name,
-                        url: getAyahAudioUrl(state.reciterId, surahNumber, ayahInSurah),
-                    },
-                ];
-                playTrackAtIndex(0);
+                return;
             }
+
+            try {
+                const { ayahs } = await fetchSurahVersesData(surahNumber);
+                if (ayahs.length > 0) {
+                    state.playlist = ayahs.map((a) => ({
+                        surah: surahNumber,
+                        ayah: a.numberInSurah,
+                        title: `${surahMeta?.name || `سورة ${surahNumber}`} — آية (${toArabicDigits(a.numberInSurah)})`,
+                        sub: reciter.name,
+                        url: getAyahAudioUrl(state.reciterId, surahNumber, a.numberInSurah),
+                    }));
+                    playTrackAtIndex(Math.max(0, ayahInSurah - 1));
+                    return;
+                }
+            } catch (err) {
+                // Fallback to single verse audio
+            }
+
+            state.playlist = [
+                {
+                    surah: surahNumber,
+                    ayah: ayahInSurah,
+                    title: `${surahMeta?.name || `سورة ${surahNumber}`} — آية (${toArabicDigits(ayahInSurah)})`,
+                    sub: reciter.name,
+                    url: getAyahAudioUrl(state.reciterId, surahNumber, ayahInSurah),
+                },
+            ];
+            playTrackAtIndex(0);
         }
 
         function playTrackAtIndex(index) {
@@ -1599,13 +1679,21 @@
 
         function changeReciter(newReciterId) {
             state.reciterId = newReciterId;
-            localStorage.setItem('quran_reciter', newReciterId);
+            safeSetStorage('quran_reciter', newReciterId);
             el.reciterSelectHome.value = newReciterId;
             el.reciterSelectPlayer.value = newReciterId;
 
+            const reciter = getReciterById(newReciterId);
+            if (state.playlist.length > 1) {
+                state.playlist = state.playlist.map((t) => ({
+                    ...t,
+                    sub: reciter.name,
+                    url: t.ayah ? getAyahAudioUrl(newReciterId, t.surah, t.ayah) : t.url,
+                }));
+            }
+
             const currentTrack = state.playlist[state.currentTrackIndex];
             if (currentTrack) {
-                const reciter = getReciterById(newReciterId);
                 if (currentTrack.ayah) {
                     currentTrack.url = getAyahAudioUrl(newReciterId, currentTrack.surah, currentTrack.ayah);
                 } else {
@@ -1640,7 +1728,7 @@
 
         function renderHadithCategories() {
             const allBtn = `
-                <button onclick="selectHadithCategory(null, 'جميع الأحاديث')" class="px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+                <button type="button" onclick="selectHadithCategory(null, 'جميع الأحاديث')" class="px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
                     state.selectedHadithCategory === null
                         ? 'bg-royal-600 dark:bg-crimson-600 text-white'
                         : 'bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder text-[#111111] dark:text-nescafe-300 hover:border-royal-500 dark:hover:border-crimson-500'
@@ -1651,9 +1739,9 @@
             const catBtns = state.hadithCategories
                 .map((cat) => {
                     const active = String(state.selectedHadithCategory) === String(cat.id);
-                    const safeTitle = String(cat.title).replace(/'/g, "\\'");
+                    const safeTitle = escapeJsSingleQuote(cat.title);
                     return `
-                        <button onclick="selectHadithCategory('${cat.id}', '${safeTitle}')" class="px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+                        <button type="button" onclick="selectHadithCategory('${cat.id}', '${safeTitle}')" class="px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition ${
                             active
                                 ? 'bg-royal-600 dark:bg-crimson-600 text-white'
                                 : 'bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder text-[#111111] dark:text-nescafe-300 hover:border-royal-500 dark:hover:border-crimson-500'
@@ -1698,7 +1786,7 @@
                 const items = data?.data || [];
                 const meta = data?.meta || {};
 
-                state.hadithTotalPages = parseInt(meta.last_page || 1, 10);
+                state.hadithTotalPages = parseInt(meta.last_page || 1, 10) || 1;
 
                 if (items.length === 0) {
                     el.hadithListContainer.innerHTML = `
@@ -1743,7 +1831,7 @@
                 el.hadithListContainer.innerHTML = `
                     <div class="col-span-full py-12 text-center rounded-2xl bg-nescafe-50 dark:bg-darkcard border border-nescafe-200 dark:border-darkborder space-y-2">
                         <p class="text-sm font-bold text-crimson-600 dark:text-crimson-400">تعذر جلب الأحاديث حالياً.</p>
-                        <button onclick="loadHadiths()" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
+                        <button type="button" onclick="loadHadiths()" class="px-4 py-2 rounded-xl bg-royal-600 dark:bg-crimson-600 text-white text-xs font-bold">إعادة المحاولة</button>
                     </div>`;
             }
         }
